@@ -53,8 +53,8 @@
   "devDependencies": {
     "@hapi/hapi": "^21.4.14",
     "@hapi/vision": "^7.0.3",
-    "@sequencemedia/eslint-config-standard": "0.4.10",
-    "@sequencemedia/eslint-config-typescript": "0.2.25",
+    "@sequencemedia/eslint-config-standard": "0.4.11",
+    "@sequencemedia/eslint-config-typescript": "0.2.26",
     "@sequencemedia/sinon-chai": "^0.0.258",
     "@types/negotiator": "^0.6.5",
     "chai": "^6.3.0",
