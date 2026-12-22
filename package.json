@@ -1,6 +1,6 @@
 {
   "name": "@modernpoacher/halacious",
-  "version": "7.0.423",
+  "version": "7.0.424",
   "description": "A HAL processor for Hapi",
   "keywords": [
     "HAL",
